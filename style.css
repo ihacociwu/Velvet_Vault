@@ -1,0 +1,30 @@
+
+body {{
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    margin: 0;
+    padding: 0;
+}}
+header {{
+    background-color: #222;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}}
+section {{
+    padding: 20px;
+    background: white;
+}}
+button {{
+    padding: 10px 20px;
+    background-color: #007BFF;
+    color: white;
+    border: none;
+    cursor: pointer;
+}}
+footer {{
+    background-color: #eee;
+    text-align: center;
+    padding: 10px;
+    font-size: 0.9em;
+}}
